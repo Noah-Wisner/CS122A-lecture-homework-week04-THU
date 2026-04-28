@@ -222,9 +222,16 @@ The files `src/start.s` and `src/sum.c` should contain your modified code. Fill 
 
 | Variable name | Value |
 | :-----------: | :---: |
-| `a`           |       |
-| `b`           |       |
-| `c`           |       |
+| `a`           |    1   |
+| `b`           |    2  |
+| `c`           |    3   |
+
+(qemu) xp /wd 0x0001007c
+000000000001007c:          1
+(qemu) xp /wd 0x00010080
+0000000000010080:          2
+(qemu) xp /wd 0x00010084
+0000000000010084:          3
 
 1.  Commit and push your changes to your GitHub repository.
 2.  Submit the assignment via **Gradescope**.
